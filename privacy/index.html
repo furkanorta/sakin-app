@@ -83,15 +83,15 @@
   <p>Sakin shows no ads. We do advertise Sakin on TikTok, and to know which ads actually bring
   people to the app, Sakin includes TikTok's App Events SDK. It sends TikTok a small set of
   events: that the app was installed and opened, that you finished the welcome screens,
-  started a free trial, subscribed or made a one-time purchase (with the price and currency),
-  or started or joined a group khatm. With these events the SDK sends technical data such as
-  your IP address, device model, operating system and app version, and on Android the
-  advertising ID, which you can reset or delete in your phone's settings. On iPhone, Sakin
-  asks once (when you first open the app's main screen) whether it may do this; the advertising identifier is shared with TikTok only if
-  you allow it, and you can change your answer any time in Settings → Privacy &amp; Security →
-  Tracking. If you don't allow it, no advertising identifier is shared: TikTok receives only the
-  events above with the technical data described, and installs from ads are measured with
-  Apple's privacy-preserving SKAdNetwork. Your location,
+  started a free trial, subscribed or made a one-time purchase (with the price and currency).
+  With these events the SDK sends technical data such as your IP address, device model,
+  operating system, app version and the advertising identifier. From version 1.4.7 on, this
+  happens only if you agree: Sakin asks once on the main screen (on iPhone with Apple's
+  tracking question). If you say no, or have not answered yet, nothing is sent to TikTok. You
+  can change your answer any time, on Android in Sakin's settings (Ad measurement) and on iPhone in
+  Settings → Privacy &amp; Security → Tracking. Older versions send these events without asking on
+  Android, and without the advertising identifier on iPhone if you declined; they also report
+  that a group khatm was started or joined. Updating the app stops this. Your location,
   prayer log, qada count, dhikr counts, khatm names and the display name you type are never
   sent to TikTok. <a href="https://www.tiktok.com/legal/page/global/privacy-policy-for-business-products/en">TikTok's
   privacy policy for business products</a> applies to this data.</p>
@@ -100,8 +100,10 @@
   <p>We also advertise Sakin with Google (for example on YouTube and Google Play). To measure
   which of these ads bring people to the app, Sakin includes Google's Firebase Analytics SDK.
   It records how the app is used in general terms (for example that it was installed and
-  opened, which screens were shown, and the same events as above: finishing the welcome
-  screens, starting a free trial, subscribing or purchasing, starting or joining a group khatm)
+  opened, which screens were shown, which features were opened or set up, and the same events
+  as above: finishing the welcome screens, starting a free trial, subscribing or purchasing).
+  From version 1.4.7 on it does not record that you prayed, counted dhikr or joined a khatm or
+  prayer circle. These events are sent
   together with technical data such as an app-instance identifier, device model, operating
   system, app version, and an approximate region that Google derives from your IP address.
   Personalized advertising (remarketing) signals are always turned off. On iPhone, the
@@ -225,9 +227,12 @@
     ifasıdır (KVKK m. 5/2-c).</li>
     <li><strong>Kullanım ve reklam ölçümü:</strong> uygulamanın kurulması, açılması, deneme ve abonelik gibi olaylar ile
     cihaz modeli, sistem sürümü ve IP adresi gibi teknik bilgiler Google (Firebase Analytics) ve TikTok'a gider.
-    iPhone'da reklam kimliği yalnızca izin verirseniz paylaşılır. Android'de reklam kimliğinizi telefon
-    ayarlarından silebilirsiniz. Bu ölçüm, reklamlarımızın işe yarayıp yaramadığını anlamaya yönelik meşru menfaatimize
-    dayanır (KVKK m. 5/2-f). Konumunuz, namaz kayıtlarınız, hatim ve halka bilgileriniz bu ölçüme girmez.</li>
+    TikTok'a bilgi, 1.4.7 sürümünden itibaren yalnızca açık rıza
+    verirseniz gider (KVKK m. 5/1). Rızanızı Android'de Sakin'in Ayarlar sayfasındaki "Reklam ölçümü" anahtarından,
+    iPhone'da telefonun Takip ayarından geri alabilirsiniz. Eski sürümler bu bilgiyi Android'de sormadan gönderir,
+    uygulamayı güncelleyince bu durur. Google Analytics ile yapılan genel kullanım ölçümü, uygulamayı geliştirmeye
+    yönelik meşru menfaatimize dayanır (KVKK m. 5/2-f). Konumunuz, namaz ve zikir kayıtlarınız, hatim ve halka
+    bilgileriniz bu ölçüme girmez.</li>
   </ul>
   <h3>Yurt dışına aktarım</h3>
   <p>Hizmet aldığımız Cloudflare, Google, TikTok, RevenueCat, Apple ve Quran Foundation'ın sunucuları yurt dışında
